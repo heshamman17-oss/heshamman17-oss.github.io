@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://heshamman17-oss.github.io/Heshamtech/sitemap.xml
 Sitemap: https://heshamman17-oss.github.io/fajr-al-furqan/sitemap.xml
+Sitemap: https://heshamman17-oss.github.io/focuslock/sitemap.xml
